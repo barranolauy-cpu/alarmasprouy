@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b1b27">
+  <meta name="description" content="Alarmas Pro: instalación de cámaras de seguridad, alarmas y soluciones de automatización para hogares y comercios.">
+  <title>Alarmas Pro | Seguridad profesional a tu alcance</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root{--bg:#0b1b27;--panel:#102635;--panel2:#142f40;--text:#f4f7f9;--muted:#b3c2cc;--blue:#28a7e8;--red:#ed514e;--line:rgba(255,255,255,.12);--max:1160px}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--text);font-family:"DM Sans",sans-serif;line-height:1.6}a{color:inherit;text-decoration:none}.wrap{width:min(var(--max),calc(100% - 44px));margin:auto}
+    header{position:sticky;top:0;z-index:10;background:rgba(11,27,39,.92);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}.nav{height:76px;display:flex;align-items:center;justify-content:space-between;gap:24px}.brand{font:800 1.2rem Manrope,sans-serif;letter-spacing:.02em}.brand span{color:var(--blue)}.navlinks{display:flex;gap:28px;color:var(--muted);font-size:.93rem}.navlinks a:hover{color:#fff}.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:13px 20px;border-radius:8px;background:var(--blue);color:#061722;font-weight:800;transition:.2s}.btn:hover{transform:translateY(-2px);filter:brightness(1.08)}.btn.outline{background:transparent;border:1px solid rgba(255,255,255,.3);color:#fff}
+    .hero{position:relative;overflow:hidden;padding:100px 0 94px;background:radial-gradient(ellipse at 78% 25%,rgba(40,167,232,.2),transparent 38%),linear-gradient(115deg,#0b1b27 25%,#102c3d 100%)}.hero:after{content:"";position:absolute;width:430px;height:430px;border:1px solid rgba(40,167,232,.18);border-radius:50%;right:-100px;top:30px;box-shadow:0 0 0 48px rgba(40,167,232,.025),0 0 0 96px rgba(40,167,232,.02)}.hero-grid{display:grid;grid-template-columns:1.08fr .92fr;align-items:center;gap:55px;position:relative;z-index:1}.eyebrow{display:inline-flex;align-items:center;gap:10px;color:#82d2ff;font-size:.78rem;font-weight:800;letter-spacing:.16em;text-transform:uppercase}.eyebrow:before{content:"";width:28px;height:2px;background:var(--red)}h1,h2,h3{font-family:Manrope,sans-serif;line-height:1.12;margin:0}h1{font-size:clamp(2.7rem,5vw,4.7rem);letter-spacing:-.045em;margin:20px 0}h1 em{font-style:normal;color:var(--blue)}.hero p{font-size:1.12rem;color:var(--muted);max-width:570px;margin:0 0 30px}.hero-actions{display:flex;gap:13px;flex-wrap:wrap}.visual{min-height:360px;position:relative;display:grid;place-items:center}.visual-card{width:min(100%,440px);aspect-ratio:1.16;border:1px solid rgba(255,255,255,.16);border-radius:22px;background:linear-gradient(145deg,rgba(40,167,232,.2),rgba(16,38,53,.92)),radial-gradient(circle at 70% 25%,rgba(255,255,255,.12),transparent 35%);box-shadow:0 28px 80px rgba(0,0,0,.32);display:grid;place-items:center;position:relative;overflow:hidden}.visual-card:before,.visual-card:after{content:"";position:absolute;border:1px solid rgba(130,210,255,.28);border-radius:50%;width:280px;height:280px}.visual-card:after{width:205px;height:205px}.camera{width:180px;height:110px;border-radius:24px;background:linear-gradient(145deg,#e7edf0,#8296a2);position:relative;z-index:1;transform:rotate(-12deg);box-shadow:15px 22px 28px rgba(0,0,0,.35)}.camera:before{content:"";position:absolute;width:72px;height:72px;border-radius:50%;background:radial-gradient(circle at 40% 35%,#4c7086 0 12%,#142b3b 24%,#07121a 62%);right:18px;top:19px;border:7px solid #c2cdd2}.camera:after{content:"";position:absolute;width:45px;height:32px;background:#d7e0e4;left:-20px;top:38px;transform:skewY(-18deg);border-radius:7px}.visual-tag{position:absolute;z-index:2;bottom:22px;left:22px;background:rgba(7,20,29,.82);border:1px solid var(--line);border-radius:10px;padding:10px 14px;font-size:.85rem;color:#dce8ee}.visual-tag b{color:#80d2ff}
+    .trust{border-bottom:1px solid var(--line);background:#0d202d}.trust-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;padding:25px 0}.trust-item{display:flex;align-items:center;gap:13px;color:var(--muted);font-size:.92rem}.trust-icon{width:38px;height:38px;display:grid;place-items:center;border-radius:10px;background:rgba(40,167,232,.13);color:#80d2ff;font-size:1.2rem}
+    section{padding:88px 0}.section-head{max-width:650px;margin-bottom:38px}.section-head h2{font-size:clamp(2rem,3.5vw,3rem);letter-spacing:-.035em;margin:14px 0}.section-head p{color:var(--muted);margin:0}.services{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.service{padding:28px;border-radius:15px;background:linear-gradient(145deg,#132e3e,#102432);border:1px solid var(--line);min-height:245px;transition:.2s}.service:hover{transform:translateY(-5px);border-color:rgba(40,167,232,.5)}.service-icon{width:48px;height:48px;border-radius:12px;background:rgba(40,167,232,.14);display:grid;place-items:center;color:#82d2ff;font-size:1.45rem;margin-bottom:24px}.service h3{font-size:1.25rem;margin-bottom:10px}.service p{color:var(--muted);font-size:.95rem;margin:0}
+    .band{background:linear-gradient(110deg,#123247,#102635);border-block:1px solid var(--line)}.band-grid{display:grid;grid-template-columns:1fr 1fr;gap:55px;align-items:center}.band h2{font-size:clamp(2rem,3.5vw,3rem);margin:14px 0}.band p{color:var(--muted)}.checks{display:grid;gap:14px;margin:24px 0}.check{display:flex;gap:12px;align-items:flex-start}.check span{color:#79d1ff;font-weight:900}.check p{margin:0;color:#e1eaf0}.panel{padding:30px;border-radius:18px;background:rgba(7,20,29,.45);border:1px solid var(--line)}.panel h3{font-size:1.35rem;margin-bottom:12px}.panel p{margin:0 0 20px}
+    .contact{display:grid;grid-template-columns:1fr auto;gap:30px;align-items:center;padding:38px;border-radius:18px;background:linear-gradient(110deg,#173d53,#102b3c);border:1px solid rgba(130,210,255,.2)}.contact h2{font-size:clamp(1.8rem,3vw,2.6rem);margin:12px 0}.contact p{color:var(--muted);margin:0}.contact-actions{display:flex;gap:12px;flex-wrap:wrap}
+    footer{padding:28px 0;border-top:1px solid var(--line);color:#93a7b4;font-size:.88rem}.foot{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}.foot strong{color:#fff}
+    @media(max-width:800px){.navlinks{display:none}.hero{padding:75px 0 65px}.hero-grid,.band-grid{grid-template-columns:1fr;gap:28px}.visual{min-height:290px}.visual-card{max-width:390px}.services{grid-template-columns:1fr 1fr}.trust-grid{grid-template-columns:1fr;gap:14px;padding:20px 0}.contact{grid-template-columns:1fr}.contact-actions{justify-content:flex-start}}
+    @media(max-width:520px){.wrap{width:min(var(--max),calc(100% - 32px))}.nav{height:66px}.nav .btn{padding:10px 13px;font-size:.85rem}.hero{padding:62px 0 45px}h1{font-size:2.65rem}.hero p{font-size:1rem}.services{grid-template-columns:1fr}section{padding:65px 0}.service{min-height:0}.contact{padding:25px}.hero-actions .btn{width:100%}}
+  </style>
+</head>
+<body>
+  <header><div class="wrap nav">
+    <a class="brand" href="#inicio">ALARMAS <span>PRO</span></a>
+    <nav class="navlinks" aria-label="Navegación"><a href="#servicios">Servicios</a><a href="#soluciones">Soluciones</a><a href="#contacto">Contacto</a></nav>
+    <a class="btn" href="https://wa.me/59800000000?text=Hola%20Alarmas%20Pro%2C%20quiero%20consultar%20por%20un%20presupuesto." target="_blank" rel="noopener">Consultar</a>
+  </div></header>
+  <main>
+    <section class="hero" id="inicio"><div class="wrap hero-grid">
+      <div><div class="eyebrow">Tecnología · Protección · Tranquilidad</div>
+        <h1>Tu seguridad,<br><em>en buenas manos.</em></h1>
+        <p>Soluciones de seguridad y automatización para hogares y comercios. Instalaciones profesionales, tecnología confiable y asesoramiento cercano.</p>
+        <div class="hero-actions"><a class="btn" href="#contacto">Solicitar presupuesto <span>↗</span></a><a class="btn outline" href="#servicios">Conocer servicios</a></div>
+      </div>
+      <div class="visual" aria-label="Ilustración de cámara de seguridad"><div class="visual-card"><div class="camera"></div><div class="visual-tag"><b>ALARMAS PRO</b> · Protección inteligente</div></div></div>
+    </div></section>
+    <div class="trust"><div class="wrap trust-grid">
+      <div class="trust-item"><div class="trust-icon">⌂</div><span>Soluciones para hogares y comercios</span></div>
+      <div class="trust-item"><div class="trust-icon">◉</div><span>Instalación y configuración profesional</span></div>
+      <div class="trust-item"><div class="trust-icon">⌁</div><span>Asesoramiento personalizado</span></div>
+    </div></div>
+    <section id="servicios"><div class="wrap">
+      <div class="section-head"><div class="eyebrow">Qué hacemos</div><h2>Seguridad pensada para tu día a día.</h2><p>Integramos tecnología para que puedas cuidar tus espacios y tener más control, estés donde estés.</p></div>
+      <div class="services">
+        <article class="service"><div class="service-icon">◉</div><h3>Cámaras de seguridad</h3><p>Instalación y configuración de cámaras para supervisar tus espacios desde el celular y contar con mayor tranquilidad.</p></article>
+        <article class="service"><div class="service-icon">⌑</div><h3>Alarmas</h3><p>Sistemas de alarma adaptados a las características de tu hogar o comercio, con asesoramiento para elegir la solución adecuada.</p></article>
+        <article class="service"><div class="service-icon">⌁</div><h3>Automatización</h3><p>Control inteligente de luces, equipos y otros dispositivos para sumar comodidad, control y eficiencia.</p></article>
+      </div>
+    </div></section>
+    <section class="band" id="soluciones"><div class="wrap band-grid">
+      <div><div class="eyebrow">A tu medida</div><h2>La solución correcta empieza por escucharte.</h2><p>Cada espacio tiene necesidades distintas. Evaluamos lo que necesitás y te orientamos para encontrar una alternativa clara y funcional.</p>
+        <div class="checks"><div class="check"><span>✓</span><p>Propuestas adaptadas a cada instalación.</p></div><div class="check"><span>✓</span><p>Equipos y tecnología seleccionados según el proyecto.</p></div><div class="check"><span>✓</span><p>Configuración y puesta en funcionamiento.</p></div></div>
+      </div>
+      <div class="panel"><h3>¿Tenés un proyecto en mente?</h3><p>Contanos qué querés proteger o automatizar. Podemos ayudarte a definir los equipos y el alcance de la instalación.</p><a class="btn" href="#contacto">Hablemos de tu proyecto ↗</a></div>
+    </div></section>
+    <section id="contacto"><div class="wrap"><div class="contact">
+      <div><div class="eyebrow">Hablemos</div><h2>Tu seguridad no se deja para después.</h2><p>Escribinos y coordinamos una consulta para tu hogar o comercio.</p></div>
+      <div class="contact-actions"><a class="btn" href="https://wa.me/59800000000?text=Hola%20Alarmas%20Pro%2C%20quiero%20solicitar%20un%20presupuesto." target="_blank" rel="noopener">WhatsApp ↗</a><a class="btn outline" href="mailto:contacto@alarmaspro.uy">Enviar email</a></div>
+    </div></div></section>
+  </main>
+  <footer><div class="wrap foot"><div><strong>ALARMAS PRO</strong> · Seguridad profesional a tu alcance.</div><div>© <span id="year"></span> Alarmas Pro. Todos los derechos reservados.</div></div></footer>
+  <script>document.getElementById('year').textContent=new Date().getFullYear();</script>
+</body>
+</html>
